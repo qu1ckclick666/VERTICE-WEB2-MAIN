@@ -1,0 +1,135 @@
+.EmpresaHero {
+    height: 80vh;
+    width: 100%;
+    background: url('../Assets/Images/HeroVerticeEmpresas.png') no-repeat center center/cover;
+    background-size: contain;
+    background-position: right center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+}
+
+.HeroOverlay {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.HeroOverlay h1 {
+    font-size: 4rem;
+    font-weight: 800;
+    color: white;
+    max-width: 500px;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    margin: 0;
+    margin-left: 10%;
+}
+
+.ContentSection {
+    background-color: var(--FondoSeccion);
+    padding: 80px 0 100px 0;
+}
+
+.EmpresasContainer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 50px 60px;
+    background-color: transparent;
+    border: 1px solid #526C92;
+    position: relative;
+    z-index: 1;
+}
+
+.ServicioItem {
+    margin-bottom: 25px;
+}
+
+.ServicioItem:last-child {
+    margin-bottom: 0;
+}
+
+.IconBox {
+    width: 45px;
+    height: 45px;
+}
+
+.IconBox img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.ServicioItem h2 {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--AzulPrincipal);
+    line-height: 1.2;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.ServicioItem p {
+    font-size: 1rem;
+    color: #17366D;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.ActionCenter {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+    margin-top: 10px;
+}
+
+.ActionCenter .BtnHablemos {
+    padding: 16px 50px;
+    font-size: 1.5rem;
+}
+
+@media (max-width: 768px) {
+    .EmpresaHero {
+        background-image: none;
+        height: 40vh;
+        background-color: var(--AzulPrincipal);
+    }
+
+    .HeroOverlay {
+        justify-content: center;
+    }
+
+    .HeroOverlay .hero-title {
+        display: none;
+    }
+
+    .hero-mobile-logo {
+        display: block !important;
+        max-width: 250px;
+    }
+
+    .EmpresasContainer {
+        padding: 30px 20px;
+        margin: 0 15px;
+    }
+}
+
+.hero-mobile-logo {
+    display: none;
+}
+
+.bg-vertice {
+    background-color: #18212A !important;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+    font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: #fff;
+}
